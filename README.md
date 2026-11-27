@@ -17,73 +17,96 @@ Here are some ideas to get you started:
 <!--
 **habibafekry3/habibafekry3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
-# <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.webp" width="35" height="35"> Hi there, I'm Habiba Fekry 
 
-<!-- Typing Animation Effect (Crimson Red Theme) -->
-<p align="left">
+
+
+
+
+  <div align="center">
+  <h1>👋 Hi, I'm Habiba Fekry</h1>
+  
+
   <a href="https://github.com/habibafekry3">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=FF2E63&width=550&lines=Computer+%26+Control+Systems+Engineer;Flutter+%26+Mobile+App+Developer;Turning+Logic+Into+Beautiful+Applications" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=D8CBEF&width=550&lines=Computer+%26+Control+Systems+Engineer;Flutter+%26+Mobile+App+Developer;Turning+Logic+Into+Beautiful+Applications" alt="Typing Animation" />
+  </a>
+  <br/>
+  <strong>Engineering Ideas into Beautiful, Accessible Digital Experiences.</strong><br/>
+  <sub>Final-Year Computer & Control Systems Engineering Student @ Mansoura University</sub>
+  <br/><br/>
+  <p>
+    <a href="https://www.linkedin.com/in/habiba-fekry-827246175">
+      <img src="https://img.shields.io/badge/LinkedIn-8B6FCB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:habibafekry80@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-8B6FCB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/habibafekry3">
+      <img src="https://img.shields.io/badge/GitHub-8B6FCB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>
+
+---
+
+## 💜 About Me
+
+> I bridge the gap between **low-level systems engineering** and **modern mobile application development**—combining analytical precision with clean, user-centered design.
+
+| 🎯 Focus Area | 💡 Highlights & Experience |
+| :--- | :--- |
+| 🎓 **Education** | B.Sc. in **Computer & Control Systems Engineering** — *Mansoura University* |
+| 📱 **Mobile Engineering** | Cross-platform iOS & Android apps with **Flutter & Dart**, **Clean Architecture**, **BLoC / Cubit**, and **RESTful APIs** |
+| 🚀 **Featured Project** | **Qabas (قبس)** — Assistive mobile app translating **Braille into Arabic** for accessible reading |
+| ⚡ **Hardware & Systems** | Hands-on experience in **Digital IC Design**, **Verilog/VHDL**, **Embedded Systems**, and **Microcontrollers** |
+| 🌱 **Currently Refining** | Scalable state management architectures, real-time cloud integrations with **Firebase**, and UI/UX polish |
+
+---
+
+## 🛠️ Tech Stack & Engineering Tools
+
+<div align="center">
+
+### 📱 Mobile, Software & Web Development
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,postman,python,cs,js,html,css,bootstrap,git,github&perline=8" alt="Mobile & Web Tech Stack" />
   </a>
 </p>
 
-A passionate and detail-oriented Engineering student bridging the gap between hardware architecture and modern mobile engineering. Fully dedicated to mastering cross-platform development and creating clean, user-friendly experiences.
-
----
-
-### 🌟 About Me
-
-* 🎓 **Academic Journey** · Studying Computer and Control Systems Engineering.
-* 🔭 **I’m currently working on** · Building practical, responsive UI templates and exploring native mobile features.
-* 🌱 **I’m currently learning** · Deep diving into the **Flutter & Dart** ecosystem—actively mastering Advanced State Management, Clean Architecture, and API Integrations.
-* 🎨 **Frontend Development** · Crafting responsive, modern, and interactive web UIs using **HTML5, CSS3, and JavaScript**.
-* ⚙️ **Hardware Legacy** · Archiving and documenting my solid academic projects in **Digital IC Design (Verilog)** and **Embedded Systems (Microcontrollers & Embedded C)**.
-
----
-
-### 🛠️ Tech Stack & Skills
-
-#### 📱 Software, Mobile & Application Engineering
-<p align="left">
-  <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=Flutter&logoColor=white" alt="Flutter" height="28px" />
-  <img src="https://img.shields.io/badge/Dart-%230175C2.svg?style=flat-square&logo=Dart&logoColor=white" alt="Dart" height="28px" />
-  <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=flat-square&logo=python&logoColor=white" alt="Python" height="28px" />
-  <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=flat-square&logo=c-sharp&logoColor=white" alt="C#" height="28px" />
-  <img src="https://img.shields.io/badge/OOP-%23333333.svg?style=flat-square" alt="OOP" height="28px" />
-  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=JavaScript&logoColor=black" alt="JavaScript" height="28px" />
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=HTML5&logoColor=white" alt="HTML5" height="28px" />
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=CSS3&logoColor=white" alt="CSS3" height="28px" />
-  <img src="https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=flat-square&logo=Bootstrap&logoColor=white" alt="Bootstrap" height="28px" />
-  <img src="https://img.shields.io/badge/Git-%23F05032.svg?style=flat-square&logo=Git&logoColor=white" alt="Git" height="28px" />
+### ⚙️ Embedded Systems, Hardware & Control
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi,matlab,linux&perline=8" alt="Embedded & Hardware Tech Stack" />
+  </a>
 </p>
 
-#### 💻 Hardware, Embedded Systems & Engineering Software
-<p align="left">
-  <img src="https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&logo=c&logoColor=white" alt="C" height="28px" />
-  <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" height="28px" />
-  <img src="https://img.shields.io/badge/MATLAB-%23ED1C24.svg?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" height="28px" />
-  <img src="https://img.shields.io/badge/Verilog_/_VHDL-%2300599C.svg?style=flat-square" alt="Verilog" height="28px" />
-  <img src="https://img.shields.io/badge/Microcontrollers-%23333333.svg?style=flat-square" alt="Microcontrollers" height="28px" />
-  <img src="https://img.shields.io/badge/Protocols_(UART,_I2C,_SPI)-%23E11584.svg?style=flat-square" alt="Protocols" height="28px" />
-</p>
+<sub><strong>Architecture & Protocols:</strong> Clean Architecture • BLoC / Cubit • RESTful APIs • Verilog / VHDL • Digital IC Design • UART / I2C / SPI</sub>
+
+</div>
 
 ---
 
-### 📊 GitHub Stats
+## 📊 GitHub Analytics
 
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=habibafekry3&theme=gotham&hide_border=true" alt="Habiba's GitHub Streak" height="180px" />
-  <img src="https://github-readme-stats-six-teal.vercel.app/api/top-langs/?username=habibafekry3&layout=compact&theme=gotham&hide_border=true" alt="Top Languages" height="180px" />
-</p>
+<div align="center">
+  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=habibafekry3&hide_border=true&background=00000000&ring=BFA2FF&fire=E0B8FF&currStreakLabel=C4A1FF&sideLabels=C4A1FF&dates=A99BCB&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
+  <img height="175" src="https://github-readme-stats-six-teal.vercel.app/api/top-langs/?username=habibafekry3&layout=compact&hide_border=true&bg_color=00000000&title_color=C4A1FF&text_color=D8CBEF&langs_count=8" alt="Top Languages" />
+</div>
 
 ---
 
-### 🤝 Connect With Me
+## 🤝 Let's Connect
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/habiba-fekry-827246175" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="32px" />
-  </a> 
+<div align="center">
+  <p>Have a project in mind, a collaboration idea, or an opportunity in Flutter & Mobile Engineering? Let's connect!</p>
+  <a href="https://www.linkedin.com/in/habiba-fekry-827246175">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-8B6FCB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:habibafekry80@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" height="32px" />
+    <img src="https://img.shields.io/badge/Send%20an%20Email-8B6FCB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <br/><br/>
+  <sub><em>Building with purpose. Learning with curiosity. Creating with passion. 💜</em></sub>
+</div>
 </p>
+
